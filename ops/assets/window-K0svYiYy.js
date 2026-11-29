@@ -1,0 +1,1 @@
+const o="Not in the demo: it runs in your browser on made-up logs, so there are no files to add or remove.",a=[{key:"15m",label:"15 min"},{key:"1h",label:"1 h"},{key:"6h",label:"6 h"},{key:"24h",label:"24 h"},{key:"7d",label:"7 days"},{key:"30d",label:"30 days"},{key:"all",label:"All"}],s="all";function n(e){return a.some(l=>l.key===e)}export{s as D,o as N,a as W,n as i};
