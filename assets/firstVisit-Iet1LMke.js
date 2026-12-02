@@ -1,0 +1,1 @@
+import{m as t}from"./storage-DNlU-WN5.js";import{a as i}from"./paths-D4ZCmM27.js";import"./index-6WfeknT2.js";import"./react-DF2MZ4dQ.js";import"./reduxjs-3A14cV9B.js";import"./mantine-Cgpg5r4_.js";import"./react-router-Vcpd1psM.js";const r="demo-first-visit-done";function I(o){return t.getItem(r)?!1:(t.setItem(r,"yes"),i(o)==="/")}export{I as takeFirstVisit};
